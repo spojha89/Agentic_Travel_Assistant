@@ -123,6 +123,11 @@ UI → Agents → Lambda → EventBridge → Agent Lambdas
                           ↓
                     Cache → DB → Analytics
 
+
+<img width="1024" height="1024" alt="Event_Architecture" src="https://github.com/user-attachments/assets/5e3a8ca9-bfa3-42df-9a0b-6a2f46d9fd10" />
+
+
+
 📊 Data & Analytics
 
 Chat context stored in DynamoDB
